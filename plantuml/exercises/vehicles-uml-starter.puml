@@ -30,7 +30,7 @@ interface Chargeable {
 Abstract Class Vehicle {
 #make : String
 +Vehicle(make : String)
-+maxSpeed() : int
++maxSpeed() : int {abstract}
 }
 
 class Car {
