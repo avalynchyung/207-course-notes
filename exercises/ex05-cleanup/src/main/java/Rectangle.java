@@ -1,26 +1,50 @@
+/**
+ * Class for Rectangle.
+ * width is the width of rectangle
+ * height is the height of rectangle
+ */
+
 public class Rectangle {
-    private double width;
-    private double height;
+  private double width;
+  private double height;
 
-    public Rectangle(double w,double h){
-        this.width=w;
-        this.height=h;
-    }
+  /**
+   * Constructs Rectangle.
+   *
+   * @param h is the height of rectangle
+   * @param w is the width of rectangle
+   */
+  public Rectangle(final double w, final double h) {
+    this.width = w;
+    this.height = h;
+  }
 
-    public double area(){
-        return width*height;
-    }
+  /**
+   * Calculates the area.
+   *
+   * @return width * height
+   */
+  public double area() {
+    return width * height;
+  }
 
-    /**
-     * scales the rectangle
-     * @param factor is how much it checks
-     */
-    public void scale(double factor) {
-      width = width * factor;
-      height = height * factor;
-    }
+  /**
+   * Scale the rectangle.
+   *
+   * @param factor is how much it checks
+   */
+  public void scale(final double factor) {
+    width = width * factor;
+    height = height * factor;
+  }
 
-    public boolean isLargerThan(Rectangle other){
-        return area() > other.area();
-    }
+  /**
+   * Checks if area is larger than other.
+   *
+   * @param other for other rectangle
+   * @return boolean if area > other area
+   */
+  public boolean isLargerThan(final Rectangle other) {
+    return area() > other.area();
+  }
 }

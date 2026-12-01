@@ -22,6 +22,11 @@ hide empty members
 '       (with their fields and methods), then add the arrows between all four
 '       types.
 
+
+interface Chargeable {
+  + charge() : void
+}
+
 Abstract Class Vehicle {
 #make : String
 +Vehicle(make : String
@@ -31,10 +36,6 @@ Abstract Class Vehicle {
 class Car {
 +Car(make : String)
 +maxSpeed() : int
-}
-
-interface Chargeable {
-  + charge() : void
 }
 
 class ElectricCar {
