@@ -27,7 +27,7 @@ interface Chargeable {
   + charge() : void
 }
 
-Abstract Class Vehicle {
+abstract class Vehicle {
 #make : String
 +Vehicle(make : String)
 +maxSpeed() : int {abstract}
