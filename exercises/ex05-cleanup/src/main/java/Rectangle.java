@@ -1,11 +1,14 @@
 /**
  * Class for Rectangle.
- * width is the width of rectangle
- * height is the height of rectangle
  */
-
 public class Rectangle {
+  /**
+   * Identifier for the width.
+   */
   private double width;
+  /**
+   * Identifier for the height.
+   */
   private double height;
 
   /**
